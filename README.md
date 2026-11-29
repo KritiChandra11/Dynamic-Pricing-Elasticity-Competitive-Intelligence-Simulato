@@ -108,3 +108,10 @@ The included `render.yaml` configures a Python web service that installs `requir
 - pandas, NumPy, scikit-learn
 - HTML, CSS, JavaScript, Chart.js
 - Gunicorn, Render
+
+
+<img width="671" height="434" alt="FullWebsite" src="https://github.com/user-attachments/assets/c909f306-ff2e-4e5a-9fac-3e8e7435ba1b" />
+<img width="578" height="161" alt="SearchAnalysis" src="https://github.com/user-attachments/assets/fe235f56-fb87-4bbc-97eb-b6a7a4264e39" />
+<img width="183" height="325" alt="Recommendation" src="https://github.com/user-attachments/assets/27fced0f-e853-4407-947f-ce3d588b98a6" />
+
+
